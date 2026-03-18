@@ -1,0 +1,11 @@
+question_type,question,expected_keywords,example_answer
+HR,"Tell me about yourself","experience, skills, education","I have 3 years of experience in software development, skilled in Python and machine learning, and I hold a Bachelor's degree in Computer Science."
+HR,"What are your strengths?","strength, skill, ability","My strengths include problem-solving, teamwork, and adaptability."
+HR,"What are your weaknesses?","weakness, improvement, skill","I sometimes take longer to start tasks, but I focus on improving time management."
+HR,"Why do you want to work with us?","company, opportunity, career","I admire your company's innovation and want to contribute my skills to impactful projects."
+HR,"Describe a challenging situation and how you handled it","challenge, problem, solution","In my previous project, we faced a deadline issue, and I coordinated with the team to finish on time."
+Technical,"Explain inheritance in Java","class, extends, object, superclass","Inheritance allows a class to acquire properties and methods from another class called superclass."
+Technical,"What is polymorphism in OOP?","polymorphism, object, method, class","Polymorphism allows objects to take multiple forms, enabling method overriding and overloading."
+Technical,"What is overfitting in machine learning?","overfitting, model, training, accuracy","Overfitting occurs when a model learns training data too well and performs poorly on new data."
+Technical,"Explain the difference between supervised and unsupervised learning","supervised, unsupervised, labeled, clustering","Supervised learning uses labeled data, while unsupervised learning finds patterns in unlabeled data."
+Technical,"What is a neural network?","neural, layer, nodes, training","A neural network is a model inspired by the human brain, consisting of layers of nodes to learn patterns in data."
